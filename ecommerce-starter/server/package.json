@@ -1,0 +1,2 @@
+{"type":"module","scripts":{"dev":"node --watch --env-file=.env index.js","admin":"node --env-file=.env set-admin.js"},
+"dependencies":{"express":"^5.1.0","cors":"^2.8.5","multer":"^2.0.2","cloudinary":"^2.5.1","firebase-admin":"^13.0.0"}}
